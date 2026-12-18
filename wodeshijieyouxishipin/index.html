@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的世界游戏视频_我的世界生存实况全集_我的世界建筑教程与模组玩法</title>
+<meta name="description" content="我的世界游戏视频频道，汇集生存实况全集、建筑教程、模组玩法与红石技巧，每日更新高能剪辑与完整攻略，带你玩转方块世界的每个细节。">
+<meta name="keywords" content="我的世界游戏视频,我的世界生存实况,我的世界建筑教程,我的世界模组玩法">
+<meta name="author" content="方块光影组">
+<meta property="og:title" content="我的世界游戏视频_我的世界生存实况全集_我的世界建筑教程与模组玩法">
+<meta property="og:description" content="每日更新的我的世界游戏视频，生存实况全集、建筑教程、模组玩法与红石技巧一站看全。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f7d5b;
+  --brand-dark:#1e5840;
+  --brand-light:#e6f2ec;
+  --accent:#e0873a;
+  --accent-soft:#fdf0e2;
+  --ink:#1c2a24;
+  --ink-soft:#4a5b53;
+  --line:#d7e3dc;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(30,88,64,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+ul,ol{padding-left:1.2em}
+.container{width:92%;max-width:var(--maxw);margin:0 auto}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,1.1rem + 1vw,2rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.1rem,.95rem + .5vw,1.3rem)}
+p{margin:0 0 1em}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.05rem,1rem + .6vw,1.45rem);
+  font-weight:800;color:var(--brand-dark);letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .cube{
+  width:1.5em;height:1.5em;border-radius:6px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0 50%,var(--accent) 50% 100%);
+  box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1rem;padding:.45rem .8rem;border-radius:10px;cursor:pointer;
+}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+  background:linear-gradient(120deg,#12352a 0%,#1e5840 45%,#2f7d5b 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.28;
+  background-image:url("https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=1400&q=60");
+  background-size:cover;background-position:center;
+  mask-image:linear-gradient(90deg,transparent,#000 60%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,1.2rem + 2.2vw,3rem);font-weight:800;margin-bottom:.5em}
+.hero p{color:#dcece4;max-width:38em;font-size:clamp(.95rem,.9rem + .3vw,1.08rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#f0984d;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,135,58,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9b3}
+.hero-stats div span{font-size:.82rem;color:#c9dfd5}
+.hero-art{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);border:4px solid rgba(255,255,255,.15)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- 通用 section ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- 视频网格 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:500;
+  transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;min-width:11rem;color:var(--ink);background:#fff;outline:none;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,125,91,.15)}
+.video-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.video-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,88,64,.05);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.video-card:hover,.video-card:focus-within{
+  transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8cd;
+}
+.video-card .thumb{position:relative;overflow:hidden;background:#dfeae4}
+.video-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.video-card:hover .thumb img{transform:scale(1.06)}
+.video-card .dur{
+  position:absolute;right:.6rem;bottom:.6rem;background:rgba(18,45,35,.82);color:#fff;
+  font-size:.75rem;padding:.12rem .5rem;border-radius:6px;
+}
+.video-card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.video-card h3{font-size:1.02rem;margin-bottom:.45em}
+.video-card .meta{font-size:.8rem;color:#6d8078;margin-bottom:.6rem}
+.video-card .desc{font-size:.88rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem}
+.card-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.3rem .7rem;border-radius:8px;font-size:.8rem;cursor:pointer;
+  transition:all .18s ease;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a55d17}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- 栏目三栏 ---------- */
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.trio-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:box-shadow .22s ease,transform .22s ease;
+}
+.trio-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.trio-card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem;font-size:1.1rem;
+}
+.trio-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- 图文长廊 ---------- */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;margin-bottom:2.6rem}
+.feature:nth-child(even){grid-template-columns:1fr 1fr}
+.feature:nth-child(even) .feature-media{order:2}
+.feature-media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.feature-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.feature-text h3{color:var(--brand-dark)}
+.feature-text p{color:var(--ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.tag{background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;padding:.2rem .7rem;border-radius:999px}
+
+/* ---------- 深度列表 ---------- */
+.deep-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;counter-reset:step}
+.deep-item{
+  background:#fff;border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.3rem;box-shadow:0 2px 8px rgba(30,88,64,.05);
+}
+.deep-item h3{margin-bottom:.4em;font-size:1.02rem}
+.deep-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* ---------- 订阅 / CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#d5e8df;margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:11rem;padding:.75rem 1rem;border-radius:999px;border:0;
+  font-size:.95rem;outline:none;color:var(--ink);
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+.form-msg{width:100%;font-size:.85rem;color:#ffe2c4;min-height:1.2em;margin-top:.4rem}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#16332a;color:#bfd5cc;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer a{color:#cfe3da;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fb9ae;
+}
+
+/* ---------- 浮动元素 ---------- */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(30,88,64,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:70;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-4px);background:var(--brand-dark)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2a24;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{flex-basis:100%;display:none;order:3}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.6rem}
+  .main-nav a{padding:.65rem .4rem;border-radius:8px}
+  .header-inner{flex-wrap:wrap}
+  .feature,.feature:nth-child(even){grid-template-columns:1fr}
+  .feature:nth-child(even) .feature-media{order:0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="我的世界游戏视频首页">
+      <span class="cube" aria-hidden="true"></span>我的世界游戏视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 栏目</button>
+    <nav class="main-nav" id="mainNav" aria-label="页内导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#videos">精选视频</a></li>
+        <li><a href="#playlists">内容分类</a></li>
+        <li><a href="#stories">制作纪实</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">方块光影组 · 每日更新</span>
+        <h1 id="heroTitle">我的世界游戏视频，把每一块方石都拍成故事</h1>
+        <p>从第一夜的泥土小屋到终末之地的高空决战，我们把《我的世界》的生存实况、建筑教程、模组玩法与红石机关，做成可以反复回看的系列合集。这里有完整的一季生存挑战、脑洞大开的超大型建筑慢剪，也有新手照着就能学会的红石小装置。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">观看精选视频</a>
+          <a class="btn btn-ghost" href="#guide">新手观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>860+</strong><span>已发布视频</span></div>
+          <div><strong>4.2亿</strong><span>累计播放</span></div>
+          <div><strong>12年</strong><span>持续更新</span></div>
+          <div><strong>36套</strong><span>完整系列</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=65" alt="像素方块风格的游戏场景画面，对应我的世界游戏视频的视觉基调" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 视频筛选 ============ -->
+  <section class="section" id="videos" aria-labelledby="videosTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">本期推荐</span>
+        <h2 id="videosTitle">精选我的世界游戏视频</h2>
+        <p>按类型筛选，或用关键词搜索标题与简介。每一期都标注了主题方向与内容长度，方便你安排连续观看的顺序。点击卡片上的按钮可以点赞或收藏，状态会保存在本地，下次打开仍然有效。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="视频类型筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="survival">生存实况</button>
+        <button class="chip" data-filter="build">建筑教程</button>
+        <button class="chip" data-filter="mod">模组玩法</button>
+        <button class="chip" data-filter="redstone">红石技巧</button>
+        <div class="search-box">
+          <input type="search" id="videoSearch" placeholder="搜索标题或简介…" aria-label="搜索我的世界游戏视频">
+        </div>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card" data-cat="survival" data-text="生存实况 孤岛逃亡 第一季 全程解说过滤">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500964757637-c85e8a162699?auto=format&fit=crop&w=640&q=60" alt="孤岛生存实况中搭建木屋与围栏的场景，我的世界游戏视频生存系列封面" loading="lazy">
+            <span class="dur">32:18</span>
+          </div>
+          <div class="body">
+            <h3>孤岛逃亡生存实况·第一季全集</h3>
+            <p class="meta">生存实况 · 更新至 12 集</p>
+            <p class="desc">资源只在三座小岛之间，开局连棵树都要抢。从挖第一块石头到自制铁镐，全程无剪辑解说过滤，适合想学稳健开局的观众。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="1284">👍 赞 <span>1284</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="build" data-text="建筑教程 现代别墅 逐块讲解">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=640&q=60" alt="现代风格白色别墅外观，我的世界建筑教程对照参考图" loading="lazy">
+            <span class="dur">25:04</span>
+          </div>
+          <div class="body">
+            <h3>现代白色别墅·逐块搭建教程</h3>
+            <p class="meta">建筑教程 · 3 个部分</p>
+            <p class="desc">从地基放线到屋顶坡度，把一栋三层现代别墅拆成可复制的步骤。包含玻璃幕墙配色、门廊雨棚与庭院灯柱的做法。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="902">👍 赞 <span>902</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="mod" data-text="模组玩法 工业自动化 传送带 电力">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=640&q=60" alt="自动化生产线风格的机械装置特写，对应我的世界模组玩法视频" loading="lazy">
+            <span class="dur">41:37</span>
+          </div>
+          <div class="body">
+            <h3>工业自动化模组·从矿石到成品</h3>
+            <p class="meta">模组玩法 · 装机与调试</p>
+            <p class="desc">一次把传送带、破碎机、发电机与储物系统串成完整产线。重点讲清楚管道走向与电力分配，避免前期频繁跳闸。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="1147">👍 赞 <span>1147</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="redstone" data-text="红石技巧 隐藏门 精准时序">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=640&q=60" alt="电路板与线路细节，作为我的世界红石技巧视频的示意图" loading="lazy">
+            <span class="dur">17:52</span>
+          </div>
+          <div class="body">
+            <h3>三格暗门红石机关·零失误版</h3>
+            <p class="meta">红石技巧 · 新手可跟</p>
+            <p class="desc">只用比石头墙多放三格的机关就能藏起整段通道。逐步演示时序控制、活塞朝向与常见失效原因排查。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="756">👍 赞 <span>756</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="survival" data-text="生存实况 极限模式 无死亡挑战">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=640&q=60" alt="昏暗森林中营火照亮的营地，我的世界极限生存实况画面" loading="lazy">
+            <span class="dur">58:12</span>
+          </div>
+          <div class="body">
+            <h3>极限模式无死亡挑战·全程录像</h3>
+            <p class="meta">生存实况 · 长时段</p>
+            <p class="desc">一次死亡就重来。前段以资源囤积为主，中段下矿洞，末段挑战要塞。全程保留失误镜头，能看到真实的应对思路。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="1598">👍 赞 <span>1598</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="build" data-text="建筑教程 空中花园 浮岛 造景">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=640&q=60" alt="层叠绿植与岩石构成的空中花园造景，对应我的世界建筑教程" loading="lazy">
+            <span class="dur">22:45</span>
+          </div>
+          <div class="body">
+            <h3>浮空花园·地形与植被搭配</h3>
+            <p class="meta">建筑教程 · 造景专场</p>
+            <p class="desc">教你用方块堆出自然的山体过渡，再用藤蔓、灯串与水面制造层次。适合想做大型建筑但怕细节单调的玩家。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="688">👍 赞 <span>688</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="mod" data-text="模组玩法 光影包 画面设置 优化">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=640&q=60" alt="黄昏时分的户外光影，对应我的世界光影模组的画面效果展示" loading="lazy">
+            <span class="dur">14:20</span>
+          </div>
+          <div class="body">
+            <h3>光影包与画质设置·中低配也能跑</h3>
+            <p class="meta">模组玩法 · 优化向</p>
+            <p class="desc">针对中低配电脑给出三套画面方案，说明渲染距离、阴影分辨率与抗锯齿如何取舍，兼顾观感与帧数稳定。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="1033">👍 赞 <span>1033</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-cat="redstone" data-text="红石技巧 刷石机 农场 效率">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=640&q=60" alt="机械效率与流程示意画面，对应我的世界自动化农场红石视频" loading="lazy">
+            <span class="dur">19:33</span>
+          </div>
+          <div class="body">
+            <h3>全自动农田与刷石机·效率对比</h3>
+            <p class="meta">红石技巧 · 装置实测</p>
+            <p class="desc">把三种常见方案放在同一存档里跑测试，记录每分钟产出数量和耗材，帮助你按自己的资源量选择。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" data-base="841">👍 赞 <span>841</span></button>
+              <button class="mini-btn favBtn">🔖 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="empty-tip" hidden>没有找到匹配的视频，试试搜索「生存」「建筑」「红石」或者清空筛选条件。</p>
+    </div>
+  </section>
+
+  <!-- ============ 内容分类 ============ -->
+  <section class="section alt" id="playlists" aria-labelledby="playlistsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">系列结构</span>
+        <h2 id="playlistsTitle">五大栏目，构成完整观看路线</h2>
+        <p>我的世界游戏视频不是零散更新，而是按主题成系列地推进。新观众可以从一季生存实况入门，再挑自己感兴趣的建筑或红石栏目深挖。</p>
+      </div>
+      <div class="trio">
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>生存实况系列</h3>
+          <p>真实存档、连续进程、不做过多方便设定。我们会保留找矿失败、被怪物偷袭、重建家园这些过程，让每一集都像一次完整的冒险。适合想看更接近原版体验的玩家。</p>
+        </div>
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>建筑教程系列</h3>
+          <p>从单体小屋到整片城镇，每期只解决一个核心难点：屋顶怎么收边、楼梯怎么转折、水体怎么分层。教程提供材料清单与方块数量，照着搭能少走很多弯路。</p>
+        </div>
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>模组玩法系列</h3>
+          <p>围绕科技、冒险与装饰三类模组展开，介绍安装顺序、常见冲突与配置建议。内容以可玩性为主，避免一上来就堆几十个模组，让新手上手更安全。</p>
+        </div>
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>红石技巧系列</h3>
+          <p>把复杂的时序与逻辑拆成小实验，用最简单的机关讲清楚原理。每个装置都会给出失败排查表，告诉你信号为什么没到位，而不只是丢一堆输出图。</p>
+        </div>
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>多人联机实录</h3>
+          <p>几位长期搭档共同开荒，频道内会分角色推进：有人负责挖矿、有人管农场、有人做建设。联机中的分工与误会在实录里保留，节奏更轻松。</p>
+        </div>
+        <div class="trio-card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>版本更新速览</h3>
+          <p>每次大版本更新后，我们会用一期视频快速梳理新方块、新生物与机制变化，并标注对生存、建筑和红石三个方向的实际影响，省去翻更新日志的时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 制作纪实 ============ -->
+  <section class="section" id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">幕后记录</span>
+        <h2 id="storiesTitle">一期我的世界游戏视频是怎样完成的</h2>
+        <p>很多人以为录游戏只需开机开麦，其实从选题到成片有明确流程。我们把工作拆成六步，保证内容稳定、画质统一，也让每期视频都能被搜索到。</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=760&q=60" alt="剪辑软件时间线与多轨素材，展示我的世界游戏视频的后期流程" loading="lazy">
+        </div>
+        <div class="feature-text">
+          <h3>选题：先定问题，再定画面</h3>
+          <p>每一期开拍前都先写一句话目标，例如「让新手在三十分钟内建完一间木屋」。目标清楚，录的时候才知道哪些镜头值得保留，哪些过程可以直接合并跳过。选题还会参考评论区的提问，把高频困惑优先做进系列。</p>
+          <div class="tag-row">
+            <span class="tag">选题策划</span><span class="tag">脚本大纲</span><span class="tag">观众提问收集</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=760&q=60" alt="游戏录制与多屏工作台，对应我的世界游戏视频的拍摄现场" loading="lazy">
+        </div>
+        <div class="feature-text">
+          <h3>录制：固定参数，保证系列观感统一</h3>
+          <p>我们固定使用同一套录制参数和画面设置，保证同一系列里观众不会看到明暗落差过大的画面。录制时会额外保留一段空镜与现场音，后期做转场和氛围铺垫时更方便，也能减少重复录制。</p>
+          <div class="tag-row">
+            <span class="tag">录制参数</span><span class="tag">素材备份</span><span class="tag">多机位</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=760&q=60" alt="屏幕上的代码与成片界面，对应我的世界游戏视频的字幕与封装环节" loading="lazy">
+        </div>
+        <div class="feature-text">
+          <h3>成片：让关键信息留在画面上</h3>
+          <p>建筑教程会在关键帧标注方块名称和朝向箭头，红石视频会把信号路径单独画出，生存实况则保留少量即时字幕帮助理解。字幕与旁白都控制在一句话能读完的长度，避免遮挡游戏界面。</p>
+          <div class="tag-row">
+            <span class="tag">字幕标注</span><span class="tag">节奏剪辑</span><span class="tag">封面设计</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="deep-list">
+        <div class="deep-item">
+          <h3>封面与标题规范</h3>
+          <p>封面只放主体与一句话卖点，标题保留核心词，方便观众在列表里一眼判断内容方向。我们不会用夸张表情或误导性画面换点击。</p>
+        </div>
+        <div class="deep-item">
+          <h3>画质与体积平衡</h3>
+          <p>发布前统一压制参数，保证长视频在移动网络下也能较快加载。片头长度控制在五秒内，减少每次点开都要等待的疲劳感。</p>
+        </div>
+        <div class="deep-item">
+          <h3>更新节奏与观众反馈</h3>
+          <p>工作日更新短节目，周末上长合集。每月会整理一次高频评论，把被问到最多的操作做成补充说明，附在对应系列末尾。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 观看指南 ============ -->
+  <section class="section alt" id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">实用建议</span>
+        <h2 id="guideTitle">第一次看我的世界游戏视频，这样安排更省时间</h2>
+        <p>新手往往一搜就看到几千条结果，不知道从哪条开始。下面按观看目的给出一条参考路径，并列出容易忽略的设置与常见误区。</p>
+      </div>
+
+      <div class="deep-list">
+        <div class="deep-item">
+          <h3>想学会生存，先看开局三集</h3>
+          <p>前三天决定整个存档的节奏。先看资源采集与庇护所搭建，再回头补矿洞探索，会比上来就学高级技巧更容易形成手感。</p>
+        </div>
+        <div class="deep-item">
+          <h3>想做建筑，跟着教程同步搭建</h3>
+          <p>建议把视频暂停在同一进度，用创造模式复刻一遍。遇到不理解的地方，先看材料清单和比例说明，再看细节装饰。</p>
+        </div>
+        <div class="deep-item">
+          <h3>红石视频分清主次</h3>
+          <p>不必记住每个方块的位置，先弄懂信号从哪来、到哪去，再看时序。这样换一个装置也能自己推导，而不是只会照搬。</p>
+        </div>
+        <div class="deep-item">
+          <h3>遇到卡顿先调画质</h3>
+          <p>把渲染距离降低两档、关闭多余的动态阴影，帧数通常就会稳定。细节美化和流畅操作之间，生存与联机场景优先选流畅。</p>
+        </div>
+        <div class="deep-item">
+          <h3>联机录制注意沟通</h3>
+          <p>多人模式里先约定分工和物资归属，比临时争抢高效得多。实录中我们也会保留分工牌，方便观众理解每个人的任务。</p>
+        </div>
+        <div class="deep-item">
+          <h3>善用合集与收藏</h3>
+          <p>把感兴趣的视频收藏起来，按主题建立自己的观看清单。本页的收藏状态会保存在浏览器中，方便你随时回到上次的进度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于我的世界游戏视频的十个解答</h2>
+        <p>以下问题来自观众留言与搜索词整理，覆盖设备、版本、素材使用与更新频率等常见疑问。点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">视频使用哪个版本录制？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>生存与红石类以稳定版本为主，模组与光影类会按当期主题说明所附版本。每期简介都会标注，方便你对照自己的客户端做准备。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">配置不高能玩模组玩法吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。我们建议先只装三到五个核心模组，把画面设置调到中等偏低，确认流畅后再逐步增加，这样排查问题也更容易。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">建筑教程会提供图纸吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>视频中会给出逐层说明和材料清单，复杂建筑会额外标注坐标参考。你可以按层数复刻，不必完全照搬细节装饰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">为什么有些生存视频不剪掉失败？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>失败的应对过程往往比顺利时更有参考价值。保留它，能帮你看见被怪物包围、矿洞迷路时该先做什么，而不是只看到完美结果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">红石装置能不能移到自己的存档？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大多数可以，但要注意朝向与方块放置顺序。视频会讲清关键位置，建议先在小范围测试通断，再搬到正式位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>工作日以短篇技巧为主，周末发布长合集。大型系列会有固定更新日，重要节点会在页面顶部和订阅区提前说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以在评论区点题吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>欢迎点题。我们每月汇总一次高频主题，优先做观众反复问到的问题，也欢迎把想做但做不好的环节描述清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">这些视频适合小朋友一起看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>内容以建造与探索为主，不含惊吓剪辑。家长可以优先选择建筑与农场类栏目，画面明亮，节奏也更平缓。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">视频里的画面设置在哪调节？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>光影类视频会单独用一期讲设置取舍，包括渲染距离、阴影分辨率与抗锯齿。看完再改，通常比盲目下调画质更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">联机实录里的分工牌有什么用？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>它记录当前谁负责挖矿、谁管农田、谁在建房。联机时物资流向清楚，冲突少，观众也更容易跟上每个人的进展。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 订阅 ============ -->
+  <section class="section" id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="subTitle">订阅更新，不错过下一期我的世界游戏视频</h2>
+          <p>留下邮箱，我们会在每个系列开更时发一封简短提醒，内容包括本期主题、预计时长与观看顺序。不会频繁打扰，也不会与其他用途共用。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱" aria-label="订阅邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我的世界游戏视频</h3>
+        <p style="font-size:.9rem;color:#b6cec4;max-width:30em">方块光影组出品的我的世界游戏视频频道，持续记录生存实况、建筑教程、模组玩法与红石技巧。所有内容以可复现、可跟学为目标，欢迎在评论区留下你希望看到的主题。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#videos">精选视频</a></li>
+          <li><a href="#playlists">内容分类</a></li>
+          <li><a href="#stories">制作纪实</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>系列入口</h3>
+        <ul>
+          <li><a href="#videos">生存实况全集</a></li>
+          <li><a href="#videos">建筑教程合集</a></li>
+          <li><a href="#videos">模组玩法专题</a></li>
+          <li><a href="#videos">红石技巧入门</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 方块光影组 · 我的世界游戏视频</span>
+      <span>内容以游戏实机录制与教学演示为主</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"我的世界游戏视频",
+      "url":"https://example.com/",
+      "description":"我的世界游戏视频频道，汇集生存实况全集、建筑教程、模组玩法与红石技巧。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"方块光影组",
+      "url":"https://example.com/",
+      "description":"专注于我的世界游戏视频制作，涵盖生存实况、建筑教程、模组玩法与红石技巧。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"视频使用哪个版本录制？","acceptedAnswer":{"@type":"Answer","text":"生存与红石类以稳定版本为主，模组与光影类会按当期主题说明所附版本，每期简介都会标注。"}},
+        {"@type":"Question","name":"配置不高能玩模组玩法吗？","acceptedAnswer":{"@type":"Answer","text":"可以先只装三到五个核心模组，把画面设置调到中等偏低，确认流畅后再逐步增加。"}},
+        {"@type":"Question","name":"建筑教程会提供图纸吗？","acceptedAnswer":{"@type":"Answer","text":"视频中会给出逐层说明和材料清单，复杂建筑会额外标注坐标参考。"}},
+        {"@type":"Question","name":"多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"工作日以短篇技巧为主，周末发布长合集，大型系列有固定更新日。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 视频筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var searchInput = document.getElementById('videoSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var matchCat = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.text + ' ' + card.querySelector('h3').textContent + ' ' + card.querySelector('.desc').textContent).toLowerCase();
+      var matchQ = q === '' || text.indexOf(q) !== -1;
+      var ok = matchCat && matchQ;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏（本地存储） ---------- */
+  var STORE_LIKE = 'mcvv_like_';
+  var STORE_FAV = 'mcvv_fav_';
+
+  cards.forEach(function(card, idx){
+    var key = 'v' + idx;
+    var likeBtn = card.querySelector('.likeBtn');
+    var favBtn = card.querySelector('.favBtn');
+    var base = parseInt(likeBtn.dataset.base, 10);
+    var span = likeBtn.querySelector('span');
+
+    if(localStorage.getItem(STORE_LIKE + key) === '1'){
+      likeBtn.classList.add('liked');
+      span.textContent = base + 1;
+    } else {
+      span.textContent = base;
+    }
+    if(localStorage.getItem(STORE_FAV + key) === '1'){
+      favBtn.classList.add('saved');
+      favBtn.innerHTML = '★ 已收藏';
+    }
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        localStorage.setItem(STORE_LIKE + key, '1');
+        showToast('已点赞，感谢支持');
+      } else {
+        span.textContent = base;
+        localStorage.removeItem(STORE_LIKE + key);
+        showToast('已取消点赞');
+      }
+    });
+
+    favBtn.addEventListener('click', function(){
+      var saved = favBtn.classList.toggle('saved');
+      if(saved){
+        favBtn.innerHTML = '★ 已收藏';
+        localStorage.setItem(STORE_FAV + key, '1');
+        showToast('已加入收藏夹');
+      } else {
+        favBtn.innerHTML = '🔖 收藏';
+        localStorage.removeItem(STORE_FAV + key);
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(v === ''){
+      formMsg.textContent = '请先填写邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '邮箱格式看起来不太对，请再检查一下。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，我们会在系列开更时通知你。';
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
